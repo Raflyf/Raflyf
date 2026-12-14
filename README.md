@@ -1,5 +1,14 @@
 <img src="./assets/hero.gif" width="100%" alt="Rafly Firmansyah, animated sakura voxel desktop with terminal and transparent taskbar" />
 
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=FFA657&center=true&vCenter=true&width=720&lines=cargo+build+--release;native+Windows+apps+in+Rust;live+wallpaper%2C+music+player%2C+transparent+taskbar;WhatsApp+and+Telegram+AI+assistant)](https://git.io/typing-svg)
+
+<img src="https://img.shields.io/github/followers/Raflyf?style=flat-square&label=Followers&color=ffa657" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/Raflyf?style=flat-square&label=Stars&color=f7a8c4" alt="GitHub stars" />
+
+</div>
+
 I write Windows apps in Rust. Ferric plays music from Spotify, YouTube Music, and local lossless files, with synced lyrics and a Windows 11 Acrylic window. WallpaperLive turns local videos, GIFs, and images into live wallpaper through libmpv. TransparentBar makes the Windows 10 and 11 taskbar transparent. I also run a WhatsApp and Telegram assistant with six levels of provider failover, backed by Rust WASM and a Next.js 16 admin console.
 
 ## Selected work
@@ -51,15 +60,7 @@ Rust, TypeScript, Python, Next.js 16, libmpv, Rust WASM
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" width="44" height="44" alt="Rust" /><br /><sub><b>Rust</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="44" height="44" alt="TypeScript" /><br /><sub><b>TypeScript</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="44" height="44" alt="Python" /><br /><sub><b>Python</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="44" height="44" alt="Tailwind CSS" /><br /><sub><b>Tailwind</b></sub></td>
-<td align="center" width="110"><sub><b>Next.js 16</b></sub></td>
-</tr>
-</table>
+<img src="https://skillicons.dev/icons?i=rust,typescript,python,nextjs,tailwind,git,windows&perline=7" alt="Rust, TypeScript, Python, Next.js, Tailwind, Git, Windows" />
 
 Windows 11 Acrylic · libmpv · Rust WASM · WhatsApp API · Telegram API
 
@@ -75,11 +76,18 @@ Windows 11 Acrylic · libmpv · Rust WASM · WhatsApp API · Telegram API
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Raflyf/Raflyf/output/snake.svg" width="100%" />
 </picture>
 
-<img src="https://raw.githubusercontent.com/Raflyf/Raflyf/main/profile-3d-contrib/profile.svg" width="100%" alt="3D contribution graph" />
+<img src="./profile-3d-contrib/profile.svg" width="100%" alt="Voxel contribution graph of the last 365 days" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Raflyf&theme=dark" width="100%" alt="GitHub profile details" />
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Raflyf&theme=dark" width="100%" alt="GitHub profile details" /></td>
+<td width="33%" valign="top"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Raflyf&theme=dark" width="100%" alt="Summary stats" /></td>
+<td width="33%" valign="top"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Raflyf&theme=dark" width="100%" alt="Repositories per language" /></td>
+<td width="33%" valign="top"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Raflyf&theme=dark" width="100%" alt="Most committed language" /></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Raflyf&theme=dark&utc=7" width="100%" alt="Productive time" /></td>
 <td width="50%" valign="top"><img src="https://streak-stats.demolab.com/?user=Raflyf&theme=dark&hide_border=true&background=0d1117&ring=ffa657&fire=ffa657&currStreakLabel=ffa657" width="100%" alt="GitHub streak" /></td>
 </tr>
 <tr>
@@ -90,16 +98,33 @@ Windows 11 Acrylic · libmpv · Rust WASM · WhatsApp API · Telegram API
 <td width="50%" valign="top"><a href="https://github.com/Raflyf/Ferric"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Raflyf&repo=Ferric&theme=dark&hide_border=true&bg_color=0d1117&title_color=ffa657&text_color=ffffff&icon_color=f7a8c4" width="100%" alt="Ferric repository live stats" /></a></td>
 <td width="50%" valign="top"><a href="https://github.com/Raflyf/WallpaperLive"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Raflyf&repo=WallpaperLive&theme=dark&hide_border=true&bg_color=0d1117&title_color=f7a8c4&text_color=ffffff&icon_color=ffa657" width="100%" alt="WallpaperLive repository live stats" /></a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/Raflyf/TransparentBar"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Raflyf&repo=TransparentBar&theme=dark&hide_border=true&bg_color=0d1117&title_color=7dd3fc&text_color=ffffff&icon_color=ffa657" width="100%" alt="TransparentBar repository live stats" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Raflyf/chat-bot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Raflyf&repo=chat-bot&theme=dark&hide_border=true&bg_color=0d1117&title_color=4ade80&text_color=ffffff&icon_color=f7a8c4" width="100%" alt="chat-bot repository live stats" /></a></td>
+</tr>
 </table>
 
 </div>
 
-<p align="center"><code>RAFLYF · BUILT IN RUST · FOR WINDOWS</code></p>
+<details>
+<summary><b>Random dev quote, click to expand</b></summary>
 
-<p align="center"><a href="https://github.com/Raflyf?tab=repositories">Explore repositories</a></p>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" width="100%" alt="Random developer quote" />
+
+</details>
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=Raflyf&style=flat-square&color=ffa657&label=PROFILE+VIEWS" alt="Profile views" />
+
+<p><code>RAFLYF · BUILT IN RUST · FOR WINDOWS</code></p>
+
+<a href="https://github.com/Raflyf?tab=repositories">Explore repositories</a>
+
+</div>
 
 <!--
-  Assets: hero.gif animated banner, ferric.svg / wallpaperlive.svg / transparentbar.svg /
-  chatbot.svg animated window cards (SMIL), snake on the output branch, 3D graph generated
-  daily into profile-3d-contrib by the workflow. Generators live in the scratch folder.
+  Assets: hero.gif animated banner, animated window cards ferric.svg / wallpaperlive.svg /
+  transparentbar.svg / chatbot.svg (SMIL), snake on the output branch, voxel contribution
+  graph at profile-3d-contrib/profile.svg rendered by scratch/gen_3d.py from GraphQL data.
 -->
