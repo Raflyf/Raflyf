@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460">
+<defs><clipPath id="cardclip"><rect width="880" height="460" rx="20"/></clipPath></defs>
+<rect width="880" height="460" rx="20" fill="#0c0d10" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
+<g clip-path="url(#cardclip)">
+<rect x="0" y="58" width="880" height="402" fill="#ffffff" opacity="0.02"/>
+<line x1="0" y1="58" x2="880" y2="58" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
+<rect x="576" y="138" width="196" height="68" rx="22" fill="#4ade80"/><polygon points="610,202 610,230 644,203" fill="#4ade80"/><circle cx="640" cy="172" r="8" fill="#0c0d10"/><circle cx="674" cy="172" r="8" fill="#0c0d10"/><circle cx="708" cy="172" r="8" fill="#0c0d10"/><rect x="630" y="222" width="196" height="68" rx="22" fill="#f5f2ed"/><polygon points="796,286 796,314 762,287" fill="#f5f2ed"/><circle cx="684" cy="256" r="8" fill="#0c0d10"/><circle cx="718" cy="256" r="8" fill="#0c0d10"/><circle cx="752" cy="256" r="8" fill="#0c0d10"/>
+</g>
+<circle cx="44" cy="29" r="7" fill="#ff5f57"/>
+<circle cx="76" cy="29" r="7" fill="#febc2e"/>
+<circle cx="108" cy="29" r="7" fill="#28c840"/>
+<text x="140" y="37" font-family="Consolas, monospace" font-size="21" font-weight="400" fill="#e8e6e3" text-anchor="start" letter-spacing="3">CHAT-BOT.EXE</text>
+<text x="836" y="38" font-family="Consolas, monospace" font-size="20" font-weight="400" fill="#8e8e93" text-anchor="end">— ▢ ✕</text>
+<rect x="48" y="118" width="56" height="6" rx="3" fill="#4ade80"/>
+<text x="48" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="60" font-weight="800" fill="#f5f2ed" text-anchor="start">chat-bot</text>
+<text x="48" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="400" fill="#a7a29e" text-anchor="start">Multimodal AI assistant for WhatsApp</text>
+<text x="48" y="280" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="400" fill="#a7a29e" text-anchor="start">&amp; Telegram. 6-tier cloud failover,</text>
+<text x="48" y="316" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="400" fill="#a7a29e" text-anchor="start">Rust WASM, Next.js 16 console.</text>
+<rect x="48" y="362" width="156" height="42" rx="21" fill="#4ade80" fill-opacity="0.14" stroke="#4ade80" stroke-opacity="0.55" stroke-width="1.5"/><text x="126" y="390" font-family="Consolas, monospace" font-size="20" font-weight="700" fill="#4ade80" text-anchor="middle">TypeScript</text><rect x="216" y="362" width="144" height="42" rx="21" fill="#4ade80" fill-opacity="0.14" stroke="#4ade80" stroke-opacity="0.55" stroke-width="1.5"/><text x="288" y="390" font-family="Consolas, monospace" font-size="20" font-weight="700" fill="#4ade80" text-anchor="middle">Rust WASM</text><rect x="372" y="362" width="156" height="42" rx="21" fill="#4ade80" fill-opacity="0.14" stroke="#4ade80" stroke-opacity="0.55" stroke-width="1.5"/><text x="450" y="390" font-family="Consolas, monospace" font-size="20" font-weight="700" fill="#4ade80" text-anchor="middle">Next.js 16</text>
+</svg>

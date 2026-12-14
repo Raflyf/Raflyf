@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460">
+<defs><clipPath id="cardclip"><rect width="880" height="460" rx="20"/></clipPath></defs>
+<rect width="880" height="460" rx="20" fill="#0c0d10" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
+<g clip-path="url(#cardclip)">
+<rect x="0" y="58" width="880" height="402" fill="#ffffff" opacity="0.02"/>
+<line x1="0" y1="58" x2="880" y2="58" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
+<clipPath id="scr"><rect x="596" y="126" width="208" height="136" rx="14"/></clipPath><g clip-path="url(#scr)"><rect x="596" y="126" width="208" height="34" fill="#f9a8c4"/><rect x="596" y="160" width="208" height="34" fill="#fbc4d6"/><rect x="596" y="194" width="208" height="34" fill="#ffd9a8"/><rect x="596" y="228" width="208" height="34" fill="#f7a8b8"/></g><rect x="596" y="126" width="208" height="136" rx="14" fill="none" stroke="#f7a8c4" stroke-width="3"/><polygon points="686,172 686,216 722,194" fill="#ffffff"/><rect x="692" y="262" width="16" height="22" fill="#f7a8c4"/><rect x="652" y="284" width="96" height="10" rx="5" fill="#f7a8c4" opacity="0.8"/>
+</g>
+<circle cx="44" cy="29" r="7" fill="#ff5f57"/>
+<circle cx="76" cy="29" r="7" fill="#febc2e"/>
+<circle cx="108" cy="29" r="7" fill="#28c840"/>
+<text x="140" y="37" font-family="Consolas, monospace" font-size="21" font-weight="400" fill="#e8e6e3" text-anchor="start" letter-spacing="3">WALLPAPERLIVE.EXE</text>
+<text x="836" y="38" font-family="Consolas, monospace" font-size="20" font-weight="400" fill="#8e8e93" text-anchor="end">— ▢ ✕</text>
+<rect x="48" y="118" width="56" height="6" rx="3" fill="#f7a8c4"/>
+<text x="48" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="60" font-weight="800" fill="#f5f2ed" text-anchor="start">WallpaperLive</text>
+<text x="48" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="400" fill="#a7a29e" text-anchor="start">Live wallpapers from local video, GIF</text>
+<text x="48" y="280" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="400" fill="#a7a29e" text-anchor="start">and images — powered by libmpv,</text>
+<text x="48" y="316" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="400" fill="#a7a29e" text-anchor="start">built natively in Rust.</text>
+<rect x="48" y="362" width="84" height="42" rx="21" fill="#f7a8c4" fill-opacity="0.14" stroke="#f7a8c4" stroke-opacity="0.55" stroke-width="1.5"/><text x="90" y="390" font-family="Consolas, monospace" font-size="20" font-weight="700" fill="#f7a8c4" text-anchor="middle">Rust</text><rect x="144" y="362" width="108" height="42" rx="21" fill="#f7a8c4" fill-opacity="0.14" stroke="#f7a8c4" stroke-opacity="0.55" stroke-width="1.5"/><text x="198" y="390" font-family="Consolas, monospace" font-size="20" font-weight="700" fill="#f7a8c4" text-anchor="middle">libmpv</text><rect x="264" y="362" width="120" height="42" rx="21" fill="#f7a8c4" fill-opacity="0.14" stroke="#f7a8c4" stroke-opacity="0.55" stroke-width="1.5"/><text x="324" y="390" font-family="Consolas, monospace" font-size="20" font-weight="700" fill="#f7a8c4" text-anchor="middle">Windows</text>
+</svg>
