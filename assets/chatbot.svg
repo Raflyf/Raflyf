@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460">
 <defs><clipPath id="cardclip"><rect width="880" height="460" rx="20"/></clipPath></defs>
 <rect width="880" height="460" rx="20" fill="#0c0d10" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
-<g clip-path="url(#cardclip)">
-<rect x="0" y="58" width="880" height="402" fill="#ffffff" opacity="0.02"/>
+<g clip-path="url(#cardclip)"><rect x="0" y="58" width="880" height="402" fill="#ffffff" opacity="0.02"/>
 <line x1="0" y1="58" x2="880" y2="58" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
-<rect x="576" y="138" width="196" height="68" rx="22" fill="#4ade80"/><polygon points="610,202 610,230 644,203" fill="#4ade80"/><circle cx="640" cy="172" r="8" fill="#0c0d10"/><circle cx="674" cy="172" r="8" fill="#0c0d10"/><circle cx="708" cy="172" r="8" fill="#0c0d10"/><rect x="630" y="222" width="196" height="68" rx="22" fill="#f5f2ed"/><polygon points="796,286 796,314 762,287" fill="#f5f2ed"/><circle cx="684" cy="256" r="8" fill="#0c0d10"/><circle cx="718" cy="256" r="8" fill="#0c0d10"/><circle cx="752" cy="256" r="8" fill="#0c0d10"/>
+<rect x="576" y="138" width="196" height="68" rx="22" fill="#4ade80"/><polygon points="610,202 610,230 644,203" fill="#4ade80"/><circle cx="640" cy="172" r="8" fill="#0c0d10"><animate attributeName="cy" values="172;163;172" dur="1.2s" begin="-0.00s" repeatCount="indefinite"/></circle><circle cx="674" cy="172" r="8" fill="#0c0d10"><animate attributeName="cy" values="172;163;172" dur="1.2s" begin="-0.30s" repeatCount="indefinite"/></circle><circle cx="708" cy="172" r="8" fill="#0c0d10"><animate attributeName="cy" values="172;163;172" dur="1.2s" begin="-0.60s" repeatCount="indefinite"/></circle><g opacity="0.92"><animate attributeName="opacity" values="0.92;0.7;0.92" dur="2.6s" repeatCount="indefinite"/><rect x="630" y="222" width="196" height="68" rx="22" fill="#f5f2ed"/><polygon points="796,286 796,314 762,287" fill="#f5f2ed"/></g><circle cx="684" cy="256" r="8" fill="#0c0d10"><animate attributeName="cy" values="256;247;256" dur="1.2s" begin="-0.30s" repeatCount="indefinite"/></circle><circle cx="718" cy="256" r="8" fill="#0c0d10"><animate attributeName="cy" values="256;247;256" dur="1.2s" begin="-0.60s" repeatCount="indefinite"/></circle><circle cx="752" cy="256" r="8" fill="#0c0d10"><animate attributeName="cy" values="256;247;256" dur="1.2s" begin="-0.90s" repeatCount="indefinite"/></circle>
 </g>
 <circle cx="44" cy="29" r="7" fill="#ff5f57"/>
 <circle cx="76" cy="29" r="7" fill="#febc2e"/>
