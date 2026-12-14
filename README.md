@@ -1,59 +1,49 @@
-<img src="./assets/hero.gif" width="100%" alt="Rafly Firmansyah — animated sakura voxel desktop with live terminal and transparent taskbar" />
+<img src="./assets/hero.gif" width="100%" alt="Rafly Firmansyah, animated sakura voxel desktop with terminal and transparent taskbar" />
 
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=FFA657&center=true&vCenter=true&width=720&lines=cargo+build+--release;Native+Windows+apps.+No+Electron.+No+bloat.;Live+wallpapers+%C2%B7+Transparent+taskbar+%C2%B7+Music+player;Multimodal+AI+for+WhatsApp+%26+Telegram)](https://git.io/typing-svg)
-
-<img src="https://img.shields.io/github/followers/Raflyf?style=flat-square&label=Followers&color=ffa657" alt="GitHub followers" />
-<img src="https://img.shields.io/github/stars/Raflyf?style=flat-square&label=Stars&color=f7a8c4" alt="GitHub stars" />
-
-</div>
-
-I build native Windows software in Rust — live wallpapers, a transparent taskbar, and a music player — fast, light, and with zero Electron. I also build multimodal AI assistants for WhatsApp and Telegram, engineered to survive provider outages through multi-tier cloud failover.
+I write Windows apps in Rust. Ferric plays music from Spotify, YouTube Music, and local lossless files, with synced lyrics and a Windows 11 Acrylic window. WallpaperLive turns local videos, GIFs, and images into live wallpaper through libmpv. TransparentBar makes the Windows 10 and 11 taskbar transparent. I also run a WhatsApp and Telegram assistant with six levels of provider failover, backed by Rust WASM and a Next.js 16 admin console.
 
 ## Selected work
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/Raflyf/Ferric"><img src="./assets/ferric.svg" width="100%" alt="Ferric — animated native Rust music player card" /></a></td>
-<td width="50%" valign="top"><a href="https://github.com/Raflyf/WallpaperLive"><img src="./assets/wallpaperlive.svg" width="100%" alt="WallpaperLive — animated native live wallpaper app card" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Raflyf/Ferric"><img src="./assets/ferric.svg" width="100%" alt="Ferric, animated native Rust music player card" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Raflyf/WallpaperLive"><img src="./assets/wallpaperlive.svg" width="100%" alt="WallpaperLive, animated live wallpaper app card" /></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/Raflyf/TransparentBar"><img src="./assets/transparentbar.svg" width="100%" alt="TransparentBar — animated transparent taskbar card" /></a></td>
-<td width="50%" valign="top"><a href="https://github.com/Raflyf/chat-bot"><img src="./assets/chatbot.svg" width="100%" alt="chat-bot — animated multimodal AI assistant card" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Raflyf/TransparentBar"><img src="./assets/transparentbar.svg" width="100%" alt="TransparentBar, animated transparent taskbar card" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Raflyf/chat-bot"><img src="./assets/chatbot.svg" width="100%" alt="chat-bot, animated WhatsApp and Telegram assistant card" /></a></td>
 </tr>
 </table>
 
 <details>
-<summary><b>Terminal — click to expand</b></summary>
+<summary><b>Terminal, click to expand</b></summary>
 
 ```text
 $ whoami
-raflyf — independent developer building native Windows software
+raflyf, independent developer
 
 $ cat focus.txt
-native desktop apps in Rust ......... Ferric, WallpaperLive, TransparentBar
-multimodal AI assistants ............ WhatsApp + Telegram, 6-tier failover
-open-source utilities ............... Python tooling, web portals
+Ferric             music player for Windows and Android
+WallpaperLive      live wallpaper engine, libmpv
+TransparentBar     transparent taskbar for Windows 10 and 11
+chat-bot           WhatsApp and Telegram assistant, 6-tier failover
 
 $ ./stack --primary
-Rust · TypeScript · Python · Next.js 16 · libmpv · Rust WASM
-
-$ exit
+Rust, TypeScript, Python, Next.js 16, libmpv, Rust WASM
 ```
 
 </details>
 
 <details>
-<summary><b>Repository index — click to expand</b></summary>
+<summary><b>Repository index, click to expand</b></summary>
 
-- [Ferric](https://github.com/Raflyf/Ferric) — native Rust music player for Windows & Android (Spotify, YouTube Music, lossless, synced lyrics)
-- [WallpaperLive](https://github.com/Raflyf/WallpaperLive) — native Windows live wallpaper engine powered by libmpv
-- [TransparentBar](https://github.com/Raflyf/TransparentBar) — transparent taskbar utility for Windows 10 & 11
-- [chat-bot](https://github.com/Raflyf/chat-bot) — multimodal AI assistant for WhatsApp & Telegram with a Next.js 16 admin console
-- [OpenPlagiarismChecker](https://github.com/Raflyf/OpenPlagiarismChecker) — open-source plagiarism checker in Python
-- [LivelyDesk](https://github.com/Raflyf/LivelyDesk) — official portal for WallpaperLive & TransparentBar
-- [snapgent-connector-rebuild](https://github.com/Raflyf/snapgent-connector-rebuild) — TypeScript connector rebuild
+- [Ferric](https://github.com/Raflyf/Ferric): native Rust music player. Spotify sign-in and library sync, YouTube Music, local lossless audio, synced lyrics, Windows 11 Acrylic.
+- [WallpaperLive](https://github.com/Raflyf/WallpaperLive): Windows live wallpaper from local video, GIF, and image files, powered by libmpv.
+- [TransparentBar](https://github.com/Raflyf/TransparentBar): transparent taskbar utility for Windows 10 and 11, built in Rust.
+- [chat-bot](https://github.com/Raflyf/chat-bot): multimodal AI assistant for WhatsApp and Telegram, Rust WASM, Next.js 16 admin console.
+- [OpenPlagiarismChecker](https://github.com/Raflyf/OpenPlagiarismChecker): open-source plagiarism checker in Python.
+- [LivelyDesk](https://github.com/Raflyf/LivelyDesk): portal for WallpaperLive and TransparentBar.
+- [snapgent-connector-rebuild](https://github.com/Raflyf/snapgent-connector-rebuild): TypeScript connector rebuild.
 
 </details>
 
@@ -87,8 +77,6 @@ Windows 11 Acrylic · libmpv · Rust WASM · WhatsApp API · Telegram API
 
 <img src="https://raw.githubusercontent.com/Raflyf/Raflyf/main/profile-3d-contrib/profile.svg" width="100%" alt="3D contribution graph" />
 
-<img src="https://ghchart.rshah.org/f7a8c4/Raflyf" width="100%" alt="Contribution chart in sakura pink" />
-
 <table>
 <tr>
 <td width="50%" valign="top"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Raflyf&theme=dark" width="100%" alt="GitHub profile details" /></td>
@@ -106,19 +94,12 @@ Windows 11 Acrylic · libmpv · Rust WASM · WhatsApp API · Telegram API
 
 </div>
 
-<div align="center">
+<p align="center"><code>RAFLYF · BUILT IN RUST · FOR WINDOWS</code></p>
 
-<img src="https://komarev.com/ghpvc/?username=Raflyf&style=flat-square&color=ffa657&label=PROFILE+VIEWS" alt="Profile views" />
-
-<p><code>RAFLYF — BUILT IN RUST, FOR WINDOWS</code></p>
-
-<a href="https://github.com/Raflyf?tab=repositories">Explore repositories →</a>
-
-</div>
+<p align="center"><a href="https://github.com/Raflyf?tab=repositories">Explore repositories</a></p>
 
 <!--
-  Assets: ./assets/hero.gif (animated), ./assets/*-cards via ferric.svg / wallpaperlive.svg /
-  transparentbar.svg / chatbot.svg (SMIL animated), snake on the `output` branch,
-  3D graph generated daily into ./profile-3d-contrib/ by the workflow.
-  Generators: scratch/gen_hero_v2.py, scratch/gen_hero_gif.py, scratch/gen_cards_v3.py
+  Assets: hero.gif animated banner, ferric.svg / wallpaperlive.svg / transparentbar.svg /
+  chatbot.svg animated window cards (SMIL), snake on the output branch, 3D graph generated
+  daily into profile-3d-contrib by the workflow. Generators live in the scratch folder.
 -->

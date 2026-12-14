@@ -9,11 +9,11 @@
 <circle cx="76" cy="29" r="7" fill="#febc2e"/>
 <circle cx="108" cy="29" r="7" fill="#28c840"/>
 <text x="140" y="37" font-family="Consolas, monospace" font-size="21" font-weight="400" fill="#e8e6e3" text-anchor="start" letter-spacing="3">FERRIC.EXE</text>
-<text x="836" y="38" font-family="Consolas, monospace" font-size="20" font-weight="400" fill="#8e8e93" text-anchor="end">— ▢ ✕</text>
+<text x="836" y="38" font-family="Consolas, monospace" font-size="20" font-weight="400" fill="#8e8e93" text-anchor="end">- ▢ ✕</text>
 <rect x="48" y="118" width="56" height="6" rx="3" fill="#ff8a3d"/>
 <text x="48" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="60" font-weight="800" fill="#f5f2ed" text-anchor="start">Ferric</text>
 <text x="48" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="400" fill="#a7a29e" text-anchor="start">Native music player for Windows &amp; Android.</text>
 <text x="48" y="280" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="400" fill="#a7a29e" text-anchor="start">Spotify sync, YouTube Music, lossless audio,</text>
-<text x="48" y="316" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="400" fill="#a7a29e" text-anchor="start">synced lyrics — Windows 11 Acrylic.</text>
+<text x="48" y="316" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="400" fill="#a7a29e" text-anchor="start">synced lyrics. Windows 11 Acrylic.</text>
 <rect x="48" y="362" width="84" height="42" rx="21" fill="#ff8a3d" fill-opacity="0.14" stroke="#ff8a3d" stroke-opacity="0.55" stroke-width="1.5"/><text x="90" y="390" font-family="Consolas, monospace" font-size="20" font-weight="700" fill="#ff8a3d" text-anchor="middle">Rust</text><rect x="144" y="362" width="156" height="42" rx="21" fill="#ff8a3d" fill-opacity="0.14" stroke="#ff8a3d" stroke-opacity="0.55" stroke-width="1.5"/><text x="222" y="390" font-family="Consolas, monospace" font-size="20" font-weight="700" fill="#ff8a3d" text-anchor="middle">Windows 11</text><rect x="312" y="362" width="120" height="42" rx="21" fill="#ff8a3d" fill-opacity="0.14" stroke="#ff8a3d" stroke-opacity="0.55" stroke-width="1.5"/><text x="372" y="390" font-family="Consolas, monospace" font-size="20" font-weight="700" fill="#ff8a3d" text-anchor="middle">Acrylic</text>
 </svg>
