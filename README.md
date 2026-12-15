@@ -73,15 +73,7 @@ Windows 11 Acrylic · libmpv · Rust WASM · WhatsApp API · Telegram API
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Raflyf/Raflyf/output/snake.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Raflyf/Raflyf/output/snake-light.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Raflyf/Raflyf/output/snake.svg" width="100%" />
-</picture>
-
 <img src="./assets/contrib-v5.svg" width="100%" alt="Contribution map and stats for the last 365 days" />
-
-<img src="./profile-3d-contrib/profile.svg" width="100%" alt="Voxel contribution graph of the last 365 days" />
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Raflyf&theme=dark" width="100%" alt="GitHub profile details" />
 
@@ -126,6 +118,5 @@ Windows 11 Acrylic · libmpv · Rust WASM · WhatsApp API · Telegram API
   hero-v5.svg animated hero banner and terminal-v5.svg animated terminal are SMIL SVGs.
   contrib-v5.svg is built from real contribution data cached from GitHub GraphQL.
   ferric.svg / wallpaperlive.svg / transparentbar.svg / chatbot.svg / plagiarism.svg /
-  livelydesk.svg are animated window cards. profile-3d-contrib/profile.svg is the voxel
-  contribution skyline. Snake animation lives on the output branch.
+  livelydesk.svg are animated window cards.
 -->
