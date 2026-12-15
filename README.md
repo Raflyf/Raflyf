@@ -92,11 +92,11 @@ Windows 11 Acrylic · libmpv · Rust WASM · WhatsApp API · Telegram API
 <td width="33%" valign="top"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Raflyf&theme=dark" width="100%" alt="Most committed language" /></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Raflyf&theme=dark&utc=7" width="100%" alt="Productive time" /></td>
+<td width="50%" valign="top"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Raflyf&theme=dark&utcOffset=7" width="100%" alt="Productive time" /></td>
 <td width="50%" valign="top"><img src="https://streak-stats.demolab.com/?user=Raflyf&theme=dark&hide_border=true&background=0d1117&ring=ffa657&fire=ffa657&currStreakLabel=ffa657" width="100%" alt="GitHub streak" /></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="https://github-readme-stats.vercel.app/api?username=Raflyf&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=ffa657&icon_color=f7a8c4&text_color=ffffff&count_private=true&include_all_commits=true" width="100%" alt="GitHub stats" /></td>
+<td width="50%" valign="top"><img src="https://github-readme-stats.vercel.app/api?username=Raflyf&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=ffa657&icon_color=f7a8c4&text_color=ffffff" width="100%" alt="GitHub stats" /></td>
 <td width="50%" valign="top"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raflyf&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=ffa657&text_color=ffffff&langs_count=6" width="100%" alt="Top languages" /></td>
 </tr>
 <tr>
