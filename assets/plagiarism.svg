@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="340" viewBox="0 0 880 340">
+<defs><clipPath id="cc"><rect width="880" height="340" rx="20"/></clipPath></defs>
+<rect width="880" height="340" rx="20" fill="#0c0d10" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
+<g clip-path="url(#cc)"><rect x="0" y="54" width="880" height="286" fill="#ffffff" opacity="0.02"/>
+<line x1="0" y1="54" x2="880" y2="54" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/></g>
+<circle cx="42" cy="27" r="6.5" fill="#ff5f57"/>
+<circle cx="72" cy="27" r="6.5" fill="#febc2e"/>
+<circle cx="102" cy="27" r="6.5" fill="#28c840"/>
+<text x="134" y="35" font-family="Consolas, monospace" font-size="19" font-weight="400" fill="#e8e6e3" text-anchor="start" letter-spacing="3">OPENPLAGIARISMCHECKER.PY</text>
+<text x="836" y="36" font-family="Consolas, monospace" font-size="19" font-weight="400" fill="#8e8e93" text-anchor="end">- ▢ ✕</text>
+<rect x="48" y="82" width="48" height="5" rx="2.5" fill="#c4b5fd"/>
+<text x="48" y="138" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="800" fill="#f5f2ed" text-anchor="start">OpenPlagiarismChecker</text>
+<text x="48" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="400" fill="#a7a29e" text-anchor="start">Self-hosted plagiarism checker for academic</text>
+<text x="48" y="208" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="400" fill="#a7a29e" text-anchor="start">documents. 5-gram shingling, multilingual</text>
+<text x="48" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="400" fill="#a7a29e" text-anchor="start">semantic similarity, concurrent source retrieval.</text>
+<rect x="48" y="266" width="100" height="38" rx="19" fill="#c4b5fd" fill-opacity="0.14" stroke="#c4b5fd" stroke-opacity="0.55" stroke-width="1.5"/><text x="98" y="291" font-family="Consolas, monospace" font-size="18" font-weight="700" fill="#c4b5fd" text-anchor="middle">Python</text><rect x="159" y="266" width="155" height="38" rx="19" fill="#c4b5fd" fill-opacity="0.14" stroke="#c4b5fd" stroke-opacity="0.55" stroke-width="1.5"/><text x="236" y="291" font-family="Consolas, monospace" font-size="18" font-weight="700" fill="#c4b5fd" text-anchor="middle">Self-hosted</text><rect x="325" y="266" width="122" height="38" rx="19" fill="#c4b5fd" fill-opacity="0.14" stroke="#c4b5fd" stroke-opacity="0.55" stroke-width="1.5"/><text x="386" y="291" font-family="Consolas, monospace" font-size="18" font-weight="700" fill="#c4b5fd" text-anchor="middle">Academic</text>
+<g>
+<rect x="600" y="92" width="220" height="200" rx="12" fill="#15141c" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2"/>
+<rect x="622" y="114" width="112" height="12" rx="4" fill="#c4b5fd" opacity="0.9"/>
+<rect x="622" y="146" width="176" height="8" rx="3" fill="#4b4756" opacity="0.8"/>
+<rect x="622" y="164" width="152" height="8" rx="3" fill="#4b4756" opacity="0.8"/>
+<rect x="622" y="182" width="168" height="8" rx="3" fill="#c4b5fd" opacity="0.95"/>
+<rect x="622" y="182" width="168" height="8" rx="3" fill="#c4b5fd"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="-0.8s" repeatCount="indefinite"/></rect>
+<rect x="622" y="200" width="130" height="8" rx="3" fill="#4b4756" opacity="0.8"/>
+<rect x="622" y="218" width="160" height="8" rx="3" fill="#4b4756" opacity="0.8"/>
+<rect x="622" y="236" width="140" height="8" rx="3" fill="#c4b5fd" opacity="0.95"/>
+<rect x="622" y="236" width="140" height="8" rx="3" fill="#c4b5fd"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="-2.0s" repeatCount="indefinite"/></rect>
+<rect x="622" y="254" width="96" height="8" rx="3" fill="#4b4756" opacity="0.8"/>
+<clipPath id="docclip"><rect x="604" y="96" width="212" height="192" rx="10"/></clipPath>
+<g clip-path="url(#docclip)"><rect x="600" y="60" width="220" height="3" fill="#ffffff" opacity="0.75"><animate attributeName="y" values="60;300;60" dur="3.6s" repeatCount="indefinite"/></rect><rect x="600" y="63" width="220" height="22" fill="#c4b5fd" opacity="0.16"><animate attributeName="y" values="63;303;63" dur="3.6s" repeatCount="indefinite"/></rect></g>
+</g>
+</svg>

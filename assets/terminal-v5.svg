@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="470" viewBox="0 0 1600 470">
+<defs>
+<clipPath id="c0"><rect x="60" y="96" width="0" height="36"><animate attributeName="width" values="0;122;122;122;0" keyTimes="0;0.0;0.07;0.99;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c1"><rect x="60" y="210" width="0" height="36"><animate attributeName="width" values="0;206;206;206;0" keyTimes="0;0.23;0.3;0.99;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c2"><rect x="60" y="324" width="0" height="36"><animate attributeName="width" values="0;192;192;192;0" keyTimes="0;0.45;0.52;0.99;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="typingZone"><rect x="0" y="0" width="1600" height="440"/></clipPath>
+</defs>
+<rect x="1" y="1" width="1598" height="468" rx="18" fill="#0c0d10" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
+<line x1="0" y1="66" x2="1600" y2="66" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2"/>
+<circle cx="42" cy="34" r="7" fill="#ff5f57"/>
+<circle cx="70" cy="34" r="7" fill="#febc2e"/>
+<circle cx="98" cy="34" r="7" fill="#28c840"/>
+<text x="136" y="41" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="19" fill="#b9b4c6" letter-spacing="3">raflyf@desktop : ~/profile</text>
+<text x="1560" y="41" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="19" fill="#8e8a99" text-anchor="end">- ▢ ✕</text>
+<g clip-path="url(#c0)"><text x="60" y="124" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="25" fill="#ffa657" font-weight="bold">$ whoami</text></g>
+<text x="172" y="124" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="25" fill="#ffa657" font-weight="bold" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.07;0.09;0.98;1" dur="12.0s" repeatCount="indefinite"/>_</text>
+<g clip-path="url(#c1)"><text x="60" y="238" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="25" fill="#ffa657" font-weight="bold">$ ls projects/</text></g>
+<text x="256" y="238" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="25" fill="#ffa657" font-weight="bold" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3;0.32;0.98;1" dur="12.0s" repeatCount="indefinite"/>_</text>
+<g clip-path="url(#c2)"><text x="60" y="352" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="25" fill="#ffa657" font-weight="bold">$ cat now.txt</text></g>
+<text x="242" y="352" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="25" fill="#ffa657" font-weight="bold" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.52;0.54;0.98;1" dur="12.0s" repeatCount="indefinite"/>_</text>
+<text x="60" y="172" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="25" fill="#f5f2ed" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.12;0.15;0.98;1" dur="12.0s" repeatCount="indefinite"/>raflyf · independent developer · Rust, TypeScript, Python</text>
+<text x="60" y="286" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="25" fill="#f5f2ed" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.35;0.38;0.98;1" dur="12.0s" repeatCount="indefinite"/>Ferric  WallpaperLive  TransparentBar  chat-bot  OpenPlagiarismChecker  LivelyDesk</text>
+<text x="60" y="400" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="25" fill="#f5f2ed" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.57;0.60;0.98;1" dur="12.0s" repeatCount="indefinite"/>native Windows software in Rust. no Electron, no bloat.</text>
+<text x="60" y="452" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="25" fill="#ffa657" font-weight="bold" opacity="0">$<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.74;0.76;0.98;1" dur="12.0s" repeatCount="indefinite"/></text>
+<rect x="96" y="428" width="13" height="27" fill="#ffaa64"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.25;0.5;0.75;1" dur="1.1s" repeatCount="indefinite"/></rect>
+</svg>
